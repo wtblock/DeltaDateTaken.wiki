@@ -23,12 +23,12 @@ Running DeltaDateTaken on these images yielded the following:
 
 The first filename in the command line is the reference file that has the correct date and time.
 
-The second filename in the command line is the offset file the is offset from the correct date and time.
+The second filename in the command line is the offset file that is offset from the correct date and time.
 
 The output of the program displays the Date Taken metadata for each file followed by the difference in the two dates in hours. The negative number (-1541.167778 hours) indicates the offset file is in the future and needs to have its date reduced in order to match the reference file's Date Taken.
 
 ## Mitigation
-In order to mitigate this issue, I used another program called Offset Hours which is documented here:
+In order to mitigate this issue, I used another program called OffsetHours which is documented here:
 
 [Welcome to the OffsetHours wiki!](https://github.com/wtblock/OffsetHours/wiki)
 
@@ -56,3 +56,5 @@ After moving the image from the Corrected folder to the original Camera Roll fol
 ![The two images are not time and date aligned](http://www.wtblock.org/images/save/MissionAccomplished.jpg)
 
 The Mark image now has the same Date Taken value as Joe's.
+
+***
