@@ -7,7 +7,7 @@ There are some rules for passing arguments to a command line program which are o
 
 * A string surrounded by double quotation marks ("string") is interpreted as a **single argument**, regardless of white space contained within. Pathnames with spaces need to be enclosed in double quotes: **"c:\temp\camera roll\some.jpg"** is a single parameter in spite of the space between "camera" and "roll".
 
-* A double quotation mark preceded by a backslash (\") is interpreted as a literal double quotation mark character (") which is referred to as an escape sequence to allow a double quote to be embedded in an argument. If the pathname ends in a backslash, the correct syntax for that pathname is **"c:\temp\camera roll\\\\"** where the double backslash is to avoid interpreting the **\\"** as a literal double quote.
+* A double quotation mark preceded by a backslash (\\") is interpreted as a literal double quotation mark character (") which is referred to as an escape sequence to allow a double quote to be embedded in an argument. If the pathname ends in a backslash, the correct syntax for that pathname is **"c:\temp\camera roll\\\\"** where the double backslash is to avoid interpreting the **\\"** as a literal double quote.
 
 * Backslashes are interpreted literally, unless they immediately precede a double quotation mark.
 
